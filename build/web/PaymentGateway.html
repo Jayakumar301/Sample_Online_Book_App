@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Payment Gateway</title>
+         <style>
+            body{
+                text-align: center;
+                background-color: black;
+            }
+            h2{
+                background-color:limegreen;
+                text-align: center;
+                font-family: Algerian;
+                border:orangered groove thick;
+            }
+            table{
+                background-color:mediumspringgreen;
+                text-align: center;
+                
+            }
+            fieldset{
+                background-color:blueviolet; 
+            }
+        </style>
+    </head>
+    <body>
+        <div align="center">
+            <fieldset>
+                <h2>Enter Your Credit Card Details</h2>
+                 <form method="post" action="PaymentConfirmationServlet">
+                <table border="1" align="center">
+                    <tr>
+                        <th>Name</th>
+                        <td> <input type="text" name="a"/></td>
+                    </tr>
+                    <tr>
+                        <th>CVV</th>
+                        <td><input type="text" name="b"/></td>
+                    </tr>
+                    <tr>
+                        <th>CardNo</th>
+                        <td><input type="text" maxlength="16" name="d"/></td>
+                    </tr>
+                    <tr>
+                        <th>Password</th>
+                        <td><input type="password" name="c"/></td>
+                    </tr>
+                    <tr>
+                        <th colspan="2"><input type="submit" value="Proceed"/></th>
+                    </tr>
+                </table>
+               
+            </form>
+            </fieldset>
+           
+        </div>
+    </body>
+</html>
